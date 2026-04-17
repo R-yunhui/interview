@@ -5,7 +5,9 @@
       "Read(//c/Users/Admin/.claude/**)",
       "mcp__tavily__tavily_search",
       "mcp__tavily__tavily_research",
-      "WebFetch(domain:mem0.ai)"
+      "WebFetch(domain:mem0.ai)",
+      "Bash(mkdir -p \"D:/ryh/personal/interview/.claude/memory\")",
+      "Bash(cp -r \"C:/Users/Admin/.claude/projects/D--ryh-personal-interview/memory/\"* \"D:/ryh/personal/interview/.claude/memory/\")"
     ]
   }
 }
