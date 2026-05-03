@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>任运辉 · 简历</title>
+<style>
+  :root {
+    --w: 210mm; --h: 297mm;
+    --pad: 20mm 18mm 18mm 18mm;
+    --text: #1a1a1a;
+    --text-light: #3d3d3d;
+    --text-muted: #6b6b6b;
+    --accent: #1e3a5f;
+    --rule: #d4d4d4;
+    --rule-strong: #b0b0b0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.6;
+    color: var(--text);
+    background: #e8e8e8;
+    display: flex;
+    justify-content: center;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    width: var(--w); min-height: var(--h);
+    background: #fff;
+    padding: var(--pad);
+    box-shadow: 0 1px 6px rgba(0,0,0,0.09);
+    margin: 10px 0;
+  }
+
+  /* ── Header ── */
+  .header { text-align: center; margin-bottom: 22pt; }
+  .name {
+    font-weight: 700; font-size: 22pt;
+    letter-spacing: 0.06em;
+    color: var(--text);
+    margin-bottom: 5pt;
+  }
+  .meta {
+    font-size: 9pt; color: var(--text-muted);
+    line-height: 1.7;
+  }
+  .meta b { color: var(--text); font-weight: 600; }
+
+  /* ── Section ── */
+  .section { margin-bottom: 20pt; }
+  .sec-title {
+    font-weight: 700; font-size: 11pt;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    padding-bottom: 4pt;
+    margin-bottom: 12pt;
+    border-bottom: 1.5pt solid var(--accent);
+    display: flex; align-items: baseline; gap: 6pt;
+  }
+  .sec-title::after {
+    content: ''; flex: 1;
+    border-bottom: 0.5pt solid var(--rule);
+  }
+
+  /* ── Entry ── */
+  .entry { margin-bottom: 14pt; }
+  .entry-row {
+    display: flex; justify-content: space-between; align-items: baseline;
+    margin-bottom: 2pt;
+  }
+  .entry-row .left { font-weight: 700; font-size: 10.5pt; }
+  .entry-row .right {
+    font-size: 9pt; color: var(--text-muted); white-space: nowrap;
+    font-family: 'SF Mono', 'Menlo', 'Consolas', monospace;
+  }
+  .entry-sub {
+    font-size: 9.5pt; color: var(--text-light);
+    margin-bottom: 6pt;
+  }
+  .entry-desc {
+    font-size: 9.5pt; color: var(--text-light);
+    line-height: 1.45; margin-bottom: 4pt;
+  }
+
+  /* ── Bullets ── */
+  .bullets { padding-left: 0; list-style: none; }
+  .bullets li {
+    font-size: 9.5pt; color: var(--text-light);
+    line-height: 1.5; margin-bottom: 2pt;
+    padding-left: 14pt; position: relative;
+  }
+  .bullets li::before {
+    content: '–'; position: absolute; left: 2pt; color: #999;
+    font-size: 8pt;
+  }
+
+  /* ── Skills ── */
+  .skill-row { font-size: 9.5pt; line-height: 1.7; margin-bottom: 4pt; }
+  .skill-row b { font-weight: 700; color: var(--text); }
+  .skill-row span { color: var(--text-light); }
+
+  /* ── Education ── */
+  .edu-row {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 10pt; margin-bottom: 3pt;
+  }
+  .edu-row .left { font-weight: 700; }
+  .edu-row .right { font-size: 9pt; color: var(--text-muted); font-family: 'SF Mono', 'Menlo', 'Consolas', monospace; }
+  .edu-detail { font-size: 9.5pt; color: var(--text-light); line-height: 1.5; }
+
+  /* ── Print ── */
+  @media print {
+    body { background: #fff; margin: 0; }
+    .page { box-shadow: none; margin: 0; width: 100%; min-height: auto; padding: 13mm 15mm 12mm 15mm; }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ═══════ HEADER ═══════ -->
+  <header class="header">
+    <h1 class="name">任 运 辉</h1>
+    <div class="meta">
+      <b>Java 开发工程师 / AI 应用开发工程师</b> · 7 年经验 · 本科 · 西南科技大学 · 2019 年毕业<br>
+      18281511768 &nbsp;|&nbsp; 1365305148@qq.com &nbsp;|&nbsp; 四川省成都市 &nbsp;|&nbsp; juejin.cn/user/299509446884119
+    </div>
+  </header>
+
+  <!-- ═══════ EXPERIENCE ═══════ -->
+  <section class="section">
+    <div class="sec-title">工作经历</div>
+
+    <!-- 考拉悠然 -->
+    <div class="entry">
+      <div class="entry-row">
+        <span class="left">成都考拉悠然科技有限公司</span>
+        <span class="right">2024.08 – 至今</span>
+      </div>
+      <div class="entry-sub">AI 应用开发工程师</div>
+
+      <div class="entry-desc"><b>深汕智能体平台 – 政务 AI 综合平台</b></div>
+      <ul class="bullets">
+        <li>面向深汕政府构建完整智能体平台，包含用户权限系统、后台管理、技能与工具市场 (MCP/Skills)、大模型网关、审计系统等模块，负责数字员工系统与可观测性体系建设</li>
+        <li>设计并落地双重数字员工形态：专精型基于毕升 (Bisheng) 工作流引擎编排固定流程，执行审批、填报等确定性业务；多精型基于开源 hermes-agent 深度改造，具备自主推理、工具调用与持续学习能力，覆盖政务多场景</li>
+        <li><b>AgentFactory (独立负责)</b>：从 0 到 1 构建自然语言→工作流自动生成系统，基于 LangGraph 构建 6 Agent 协作架构 + 6 节点处理管线，支持毕升全部现有节点类型 (20+ 种)</li>
+        <li>AgentFactory 用户通过对话即可一键创建复杂工作流，替代传统拖拽节点编排，工作流生成准确率约 85%，符合政企用户预期</li>
+        <li>改造 hermes-agent：新增 API Server 推理接口与 HITL (Human-in-the-Loop) 审批机制、对接外部定时任务调度中心、浏览器持久化双镜像构建方案</li>
+        <li>自研 Langfuse LLM 可观测性插件，实现 tracing / generation / span 三级全链路追踪，将毕升引擎、AgentFactory、hermes-agent 三套异构系统统一接入，通过 x-user JWT 实现按用户/租户维度的调用追溯与审计</li>
+      </ul>
+
+      <div class="entry-desc" style="margin-top:10pt;"><b>Video-Agent – 基于 ReAct 范式的智能视频分析代理系统</b></div>
+      <ul class="bullets">
+        <li>设计并实现 UranToolCallingManager 核心调度器，将 ReAct「思考–行动–观察–循环」流程工程化落地，统一管理 7 大业务工具的定义解析、执行协调、上下文传递与租户级并发控制</li>
+        <li>实现多工具编排串联机制 (检索→算法匹配→分析→布控→报告)，通过 resultId / taskIdList 上下文传递衔接多轮 ReAct 循环，支持工具间的自动组合与接力</li>
+        <li>主导 bind_ability CV 算法匹配工具开发：自动匹配或动态生成算法能力，处理匹配/部分匹配/无匹配三种分支，无匹配时触发自动能力生成流程并绑定到视频执行结构化分析</li>
+        <li>Spring Event + Kafka 解耦工具层与 SSE 推送层 (5 种事件类型)；Redis 状态轮询实现人机协同确认 (确认/中断/错误三态流转)</li>
+      </ul>
+
+      <div class="entry-desc" style="margin-top:10pt;"><b>UU Holo – AR 智能助手系统</b></div>
+      <ul class="bullets">
+        <li>设计 4 层微服务架构 (接入层 uuholo_fastrtc / 应用层 lm-assistant / 能力层 big-model / 智能层 smart_agent)，主导核心链路方案设计与后端实现</li>
+        <li>全链路流式处理 VAD → 讯飞 ASR → WarmupChain 垫片 → VisionChain 视觉分析 → RAG 检索 → 回答生成，端到端 &lt; 2s；WarmupChain 与 VisionChain 并行执行，先出垫片反馈再出分析结果，降低用户感知延迟</li>
+        <li>构建多路 RAG 检索：文本稀疏 + 稠密 + 图片向量三路召回，加权融合 + Rerank 重排序；单节点支撑 100+ WebRTC 并发连接，30fps 实时视频流</li>
+        <li>统一 WebRTC + WebSocket 协议层，一套后端服务同时支撑 AR 眼镜、手机 APP、H5、小程序多端接入</li>
+      </ul>
+
+      <div class="entry-desc" style="margin-top:10pt;"><b>OSMAGIC 智慧城市 AI 算法平台 – 城市治理事件管理</b></div>
+      <ul class="bullets">
+        <li><b>学习中心 (独立负责)</b>：从 0 到 1 构建用户自助训练小模型的完整平台，替代传统厂商定制模式，算法上线周期从数周缩短至天级</li>
+        <li>学习中心涵盖数据集管理、标注任务分配与多人协作、GPU 训练任务调度与监控、模型评估验证、镜像打包发布全流程闭环，训练完成一键发布为算法能力直接绑定摄像头执行检测</li>
+        <li><b>事件中心 &amp; 大模型智能研判</b>：开发事件中心告警展示模块；引入 VLM 大模型替代纯规则研判，将告警图片 + CV 检测框 + 用户预设警戒框输入大模型，结合 Prompt 工程为 6 种告警类型定制研判规则，JSON 结构化输出，与原有规则引擎并行运行</li>
+      </ul>
+    </div>
+
+    <!-- 致远 -->
+    <div class="entry" style="margin-top:16pt;">
+      <div class="entry-row">
+        <span class="left">北京致远互联软件股份有限公司</span>
+        <span class="right">2021.05 – 2024.08</span>
+      </div>
+      <div class="entry-sub">Java 开发工程师 / 小组长 (带 3–4 人)</div>
+
+      <div class="entry-desc"><b>协同云-云设计平台 · 开发小组长</b></div>
+      <ul class="bullets">
+        <li>参与技术选型，主导分布式服务架构设计 (Spring Boot + Nacos + Kafka)，负责项目落地与生产环境部署</li>
+        <li>管控小组开发进度，撰写功能设计文档，定期组织 Code Review 保障代码质量与一致性</li>
+        <li>主导多轮性能优化专项：热点数据预热 + Caffeine / Redis 多级缓存 + 异步化编排，整体性能提升 20%+；慢 SQL 治理 (Explain + 索引重建 + 批量执行)，核心接口耗时从 <b>1500ms 降至 80ms</b></li>
+        <li>多次线上应急 (OOM、Full GC、死锁)，基于 Kafka + 本地消息表实现分布式事务最终一致性，解决跨服务数据同步可靠性</li>
+      </ul>
+
+      <div class="entry-desc" style="margin-top:10pt;"><b>CAP 设计器多版本兼容 &amp; 云端融合</b></div>
+      <ul class="bullets">
+        <li>主导 v8.1sp1 / v8.1sp2 / v8.2 三个大版本的基座升级，与 v5 基座方团队对接逐版梳理接口变更与特性差异</li>
+        <li>通过模板方法模式抽象公共流程，各版本差异下沉子类实现，避免分支蔓延；升级后不同版本用户可统一在云设计平台完成应用包设计</li>
+        <li>解决跨数据库类型 (MySQL / Oracle / 达梦) 应用包导入时单行数据超过 MySQL 65535 字节限制的兼容问题；开发应用包样式快捷修改工具及表单字段批量修改工具，交付效率提升 30% 以上</li>
+      </ul>
+    </div>
+
+    <!-- 华宇 -->
+    <div class="entry" style="margin-top:16pt;">
+      <div class="entry-row">
+        <span class="left">北京华宇信息科技有限公司</span>
+        <span class="right">2020.07 – 2021.04</span>
+      </div>
+      <div class="entry-sub">Java 开发工程师</div>
+      <div class="entry-desc"><b>政法委协同平台</b></div>
+      <ul class="bullets">
+        <li>主导平台核心模块的需求分析、设计文档编写及后端开发，支撑政法委日常业务流转与跨部门协作</li>
+        <li>主导国产化数据库适配：将原有 Oracle 业务平滑迁移至达梦 (DM8)、神通 (ShenTong) 等国产数据库，处理 SQL 方言差异 (分页语法、函数兼容性、序列/自增主键差异)，保障迁移后功能等价且性能不退化</li>
+      </ul>
+    </div>
+
+    <!-- 海康 -->
+    <div class="entry" style="margin-top:16pt;">
+      <div class="entry-row">
+        <span class="left">杭州海康威视数字技术股份有限公司</span>
+        <span class="right">2019.05 – 2020.07</span>
+      </div>
+      <div class="entry-sub">Java 开发工程师 · 入职首季度绩效优秀并提前转正</div>
+      <div class="entry-desc"><b>智慧内保组件 &amp; 静态人像比对系统数据看板</b></div>
+      <ul class="bullets">
+        <li>主导数据接入模块全流程开发：从数据库表结构设计到多源异构数据协议适配 (REST API / FTP 文件 / 数据库同步)，日均处理近千万条数据</li>
+        <li>Kafka 削峰解耦 + 线程池并发处理 + HTTP/FTP 连接池管理外部连接，端到端处理延迟控制在可靠时间窗口内</li>
+        <li>负责车辆、人体、人脸三位一体的数据看板组件开发，通过摄像头及第三方采集的结构化数据驱动可视化应用</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═══════ SKILLS ═══════ -->
+  <section class="section">
+    <div class="sec-title">专业技能</div>
+
+    <div class="skill-row"><b>语言</b>：Java (主力，虚拟线程、JVM 调优、并发编程)、Python</div>
+    <div class="skill-row"><b>Java 生态</b>：Spring Boot / Spring AI / MyBatis / Netty；常用设计模式；JVM 性能调优 (内存泄漏排查、GC 策略、堆dump分析)</div>
+    <div class="skill-row"><b>AI 框架</b>：LangChain / LangGraph / Spring AI</div>
+    <div class="skill-row"><b>AI 范式与协议</b>：ReAct Agent / RAG / Tool Calling / VLM / Prompt Engineering；MCP (Model Context Protocol) / Skills / A2A (Agent-to-Agent)</div>
+    <div class="skill-row"><b>分布式与中间件</b>：Kafka (消息可靠性、顺序性、消息堆积治理)、Redis (缓存穿透/击穿/雪崩、分布式锁)；Nacos、Sentinel、Zookeeper；分布式事务 (Kafka + 本地消息表)、分布式一致性算法</div>
+    <div class="skill-row"><b>数据库与搜索</b>：MySQL (索引优化、SQL 调优、事务与锁机制)、ElasticSearch (全文检索、聚合分析)、Milvus (向量检索、多路召回融合)</div>
+    <div class="skill-row"><b>实时通信</b>：WebRTC (FastRTC)、WebSocket、SSE 服务端推送</div>
+    <div class="skill-row"><b>语音与视觉</b>：讯飞 ASR/TTS、VAD 语音活动检测、CV 算法集成 (目标检测、行为识别)</div>
+    <div class="skill-row"><b>DevOps</b>：Docker、Kubernetes、SkyWalking (链路追踪)</div>
+  </section>
+
+  <!-- ═══════ EDUCATION ═══════ -->
+  <section class="section">
+    <div class="sec-title">教育背景</div>
+    <div class="edu-row">
+      <span class="left">西南科技大学</span>
+      <span class="right">2015.08 – 2019.05</span>
+    </div>
+    <div class="edu-detail">
+      信息与计算科学 · 本科 · 理学院<br>
+      GPA 专业前 10% · 理学院院团委优秀干事 · 数学建模小美赛三等奖<br>
+      相关课程：计算机组成原理、计算机网络、操作系统、算法与数据结构、数据库系统概论、数学分析、高等代数与解析几何
+    </div>
+  </section>
+
+  <!-- ═══════ SELF-EVAL ═══════ -->
+  <section class="section">
+    <div class="sec-title">自我评价</div>
+    <ul class="bullets">
+      <li>7 年 Java 后端开发经验，经历安防 (海康) → 政法 (华宇) → 企业服务 (致远) → AI (考拉悠然)，各阶段均能快速深入业务并承担核心角色</li>
+      <li>近一年在考拉悠然深度参与 4 个 AI 项目 (深汕智能体平台 / Video-Agent / UU Holo / OSMAGIC 算法平台)，涵盖 ReAct Agent、LangGraph 多 Agent、RAG、WebRTC 等 AI 工程范式，并独立交付其中多个核心模块</li>
+      <li>在致远互联担任小组长 3 年，具备带领小团队、管控开发进度、组织技术评审的实际管理经验</li>
+      <li>擅长性能调优，具备从业务代码到 JVM 底层、从单条 SQL 到分布式架构的全链路问题定位与优化能力，有接口响应从 1500ms 优化至 80ms 的实际案例</li>
+      <li>具备 Java + Python 双语言跨栈开发能力，一年内完成从传统企业 Java 开发到 AI Agent 工程化的技术转型</li>
+    </ul>
+  </section>
+
+</div>
+</body>
+</html>

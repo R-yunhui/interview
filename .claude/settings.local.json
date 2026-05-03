@@ -7,7 +7,14 @@
       "mcp__tavily__tavily_research",
       "WebFetch(domain:mem0.ai)",
       "Bash(mkdir -p \"D:/ryh/personal/interview/.claude/memory\")",
-      "Bash(cp -r \"C:/Users/Admin/.claude/projects/D--ryh-personal-interview/memory/\"* \"D:/ryh/personal/interview/.claude/memory/\")"
+      "Bash(cp -r \"C:/Users/Admin/.claude/projects/D--ryh-personal-interview/memory/\"* \"D:/ryh/personal/interview/.claude/memory/\")",
+      "mcp__firecrawl-mcp__firecrawl_search",
+      "mcp__firecrawl-mcp__firecrawl_scrape",
+      "Bash(npx skills *)",
+      "PowerShell(pip install *)",
+      "Bash(Get-ChildItem \"D:\\\\ryh\\\\work\\\\python_workspace\\\\agentfactory\" -Recurse -Depth 2 -Name)",
+      "Bash(Select-Object -First 80)",
+      "PowerShell(\\(Get-ChildItem \"D:\\\\ryh\\\\work\\\\python_workspace\\\\agentfactory\\\\core\" -Name\\).Count; Get-ChildItem \"D:\\\\ryh\\\\work\\\\python_workspace\\\\agentfactory\\\\core\" -Name)"
     ]
   }
 }
