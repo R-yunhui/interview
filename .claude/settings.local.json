@@ -14,7 +14,10 @@
       "PowerShell(pip install *)",
       "Bash(Get-ChildItem \"D:\\\\ryh\\\\work\\\\python_workspace\\\\agentfactory\" -Recurse -Depth 2 -Name)",
       "Bash(Select-Object -First 80)",
-      "PowerShell(\\(Get-ChildItem \"D:\\\\ryh\\\\work\\\\python_workspace\\\\agentfactory\\\\core\" -Name\\).Count; Get-ChildItem \"D:\\\\ryh\\\\work\\\\python_workspace\\\\agentfactory\\\\core\" -Name)"
+      "PowerShell(\\(Get-ChildItem \"D:\\\\ryh\\\\work\\\\python_workspace\\\\agentfactory\\\\core\" -Name\\).Count; Get-ChildItem \"D:\\\\ryh\\\\work\\\\python_workspace\\\\agentfactory\\\\core\" -Name)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)"
     ]
   }
 }

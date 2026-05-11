@@ -83,6 +83,10 @@
     font-size: 9.5pt; color: var(--text-light);
     line-height: 1.45; margin-bottom: 4pt;
   }
+  .proj-desc {
+    font-size: 9pt; color: var(--text-muted);
+    line-height: 1.45; margin-bottom: 5pt;
+  }
 
   /* ── Bullets ── */
   .bullets { padding-left: 0; list-style: none; }
@@ -125,10 +129,26 @@
   <header class="header">
     <h1 class="name">任 运 辉</h1>
     <div class="meta">
-      <b>Java 开发工程师 / AI 应用开发工程师</b> · 7 年经验 · 本科 · 西南科技大学 · 2019 年毕业<br>
+      <b>AI Agent 应用开发工程师 / Java 开发工程师</b> · 7 年经验 · 本科 · 西南科技大学 · 2019 年毕业<br>
       18281511768 &nbsp;|&nbsp; 1365305148@qq.com &nbsp;|&nbsp; 四川省成都市 &nbsp;|&nbsp; juejin.cn/user/299509446884119
     </div>
   </header>
+
+  <!-- ═══════ SKILLS ═══════ -->
+  <section class="section">
+    <div class="sec-title">专业技能</div>
+
+    <div class="skill-row"><b>语言</b>：Java (主力，虚拟线程、JVM 调优、并发编程)、Python</div>
+    <div class="skill-row"><b>Java 生态</b>：Spring Boot / Spring AI / MyBatis / Netty；常用设计模式；JVM 性能调优 (内存分析、GC 策略)</div>
+    <div class="skill-row"><b>AI Agent 框架</b>：LangChain / LangGraph / LlamaIndex / Spring AI；FastAPI (Python Web)</div>
+    <div class="skill-row"><b>Agent 开发平台</b>：Dify / Coze / 毕升 (Bisheng)，有深入调研与集成经验</div>
+    <div class="skill-row"><b>Agent 核心技术</b>：ReAct / Tool Calling / 任务规划 (Task Planning) / 记忆机制 (Memory) / 多 Agent 协作 (Multi-Agent) / HITL 人机协同</div>
+    <div class="skill-row"><b>RAG &amp; 多模态</b>：检索增强生成 (RAG) / VLM 视觉语言模型 / Prompt Engineering；MCP / Skills / A2A 协议</div>
+    <div class="skill-row"><b>分布式与中间件</b>：Kafka (消息可靠性、顺序性、堆积治理)、Redis (缓存穿透/击穿/雪崩、分布式锁)；Nacos、Sentinel、Zookeeper；分布式事务 (Kafka + 本地消息表)</div>
+    <div class="skill-row"><b>数据库与搜索</b>：MySQL (索引优化、SQL 调优、事务与锁机制)、ElasticSearch (全文检索、聚合分析)、Milvus (向量检索、多路召回融合)</div>
+    <div class="skill-row"><b>实时通信 &amp; 音视频</b>：WebRTC (FastRTC)、WebSocket、SSE 服务端推送；讯飞 ASR/TTS、VAD 语音活动检测</div>
+    <div class="skill-row"><b>DevOps &amp; 部署</b>：Docker、Kubernetes、SkyWalking (链路追踪)；LLM API 服务化部署</div>
+  </section>
 
   <!-- ═══════ EXPERIENCE ═══════ -->
   <section class="section">
@@ -142,37 +162,41 @@
       </div>
       <div class="entry-sub">AI 应用开发工程师</div>
 
-      <div class="entry-desc"><b>深汕智能体平台 – 政务 AI 综合平台</b></div>
+      <div class="entry-desc"><b>深汕智能体平台 – 政务 AI Agent 综合平台</b></div>
+      <div class="proj-desc">面向深汕政府的完整 AI Agent 平台，提供从数字员工创建、编排调度到全链路审计的一站式能力。负责数字员工系统与可观测性体系建设。</div>
       <ul class="bullets">
-        <li>面向深汕政府构建完整智能体平台，包含用户权限系统、后台管理、技能与工具市场 (MCP/Skills)、大模型网关、审计系统等模块，负责数字员工系统与可观测性体系建设</li>
-        <li>设计并落地双重数字员工形态：专精型基于毕升 (Bisheng) 工作流引擎编排固定流程，执行审批、填报等确定性业务；多精型基于开源 hermes-agent 深度改造，具备自主推理、工具调用与持续学习能力，覆盖政务多场景</li>
-        <li><b>AgentFactory (独立负责)</b>：从 0 到 1 构建自然语言→工作流自动生成系统，基于 LangGraph 构建 6 Agent 协作架构 + 6 节点处理管线，支持毕升全部现有节点类型 (20+ 种)</li>
-        <li>AgentFactory 用户通过对话即可一键创建复杂工作流，替代传统拖拽节点编排，工作流生成准确率约 85%，符合政企用户预期</li>
-        <li>改造 hermes-agent：新增 API Server 推理接口与 HITL (Human-in-the-Loop) 审批机制、对接外部定时任务调度中心、浏览器持久化双镜像构建方案</li>
-        <li>自研 Langfuse LLM 可观测性插件，实现 tracing / generation / span 三级全链路追踪，将毕升引擎、AgentFactory、hermes-agent 三套异构系统统一接入，通过 x-user JWT 实现按用户/租户维度的调用追溯与审计</li>
+        <li>以 hermes-agent 为底座构建<b>数字员工</b>，支持用户自助创建——自由选配或由大模型根据需求描述智能推荐 MCP 工具 / Skills / 知识库 / LLM 模型 / 毕升工作流 (封装为 MCP)，覆盖审批自动化、智能问答、定时巡检等多类政务场景</li>
+        <li>每个数字员工为独立 K8s Pod，按使用状态动态拉起/停止，实现资源按需分配与多租户隔离，支撑同时运行多个活跃实例</li>
+        <li><b>AgentFactory (独立负责)</b>：基于 LangGraph + LangChain 构建 6 Agent 多智能体协作架构，实现自然语言→毕升工作流自动生成，支持全部 20+ 节点类型，生成准确率约 85%</li>
+        <li>开发 Langfuse 插件，将毕升、AgentFactory、hermes-agent 的大模型完整执行链路统一接入 tracing，满足政务合规对每次调用可追溯、可审计的要求</li>
       </ul>
 
       <div class="entry-desc" style="margin-top:10pt;"><b>Video-Agent – 基于 ReAct 范式的智能视频分析代理系统</b></div>
+      <div class="proj-desc">将 LLM 与 CV 算法结合的智能视频分析系统，用户通过自然语言驱动视频检索、分析、布控等任务。服务于政企安防、智慧城市等场景。</div>
       <ul class="bullets">
-        <li>设计并实现 UranToolCallingManager 核心调度器，将 ReAct「思考–行动–观察–循环」流程工程化落地，统一管理 7 大业务工具的定义解析、执行协调、上下文传递与租户级并发控制</li>
-        <li>实现多工具编排串联机制 (检索→算法匹配→分析→布控→报告)，通过 resultId / taskIdList 上下文传递衔接多轮 ReAct 循环，支持工具间的自动组合与接力</li>
-        <li>主导 bind_ability CV 算法匹配工具开发：自动匹配或动态生成算法能力，处理匹配/部分匹配/无匹配三种分支，无匹配时触发自动能力生成流程并绑定到视频执行结构化分析</li>
-        <li>Spring Event + Kafka 解耦工具层与 SSE 推送层 (5 种事件类型)；Redis 状态轮询实现人机协同确认 (确认/中断/错误三态流转)</li>
+        <li>设计 UranToolCallingManager 核心调度器，将 ReAct「思考–行动–观察–循环」范式工程化落地，引入 Tool Search 动态发现机制，将全量工具注入优化为按需检索加载，解决工具增多导致的上下文膨胀与模型注意力稀释问题</li>
+        <li>设计上下文传递机制，将多轮 ReAct 循环串联为可自动衔接的执行链路 (检索→匹配→分析→布控→报告)，支撑单次对话最多多轮工具调用的复杂任务</li>
+        <li>主导 bind_ability CV 算法匹配工具，根据用户需求自动匹配平台算法库，无现成算法时触发自动能力生成流程，算法覆盖多种安防与工业场景</li>
+        <li>搭建多模态预处理管线，统一音频、图片、视频、文本四种输入模态到 ReAct 决策入口，支持拒答短路等优化策略</li>
+        <li>Spring Event + Kafka 解耦工具层与 SSE 推送层，Redis 状态轮询实现关键操作的人机协同确认 (确认/中断/错误三态流转)</li>
       </ul>
 
       <div class="entry-desc" style="margin-top:10pt;"><b>UU Holo – AR 智能助手系统</b></div>
+      <div class="proj-desc">融合 WebRTC、ASR、VLM、RAG 的多模态 AR 智能助手，实现"所见即所问"的语音交互体验。支持 AR 眼镜、手机 APP、H5、小程序等多端接入。</div>
       <ul class="bullets">
-        <li>设计 4 层微服务架构 (接入层 uuholo_fastrtc / 应用层 lm-assistant / 能力层 big-model / 智能层 smart_agent)，主导核心链路方案设计与后端实现</li>
-        <li>全链路流式处理 VAD → 讯飞 ASR → WarmupChain 垫片 → VisionChain 视觉分析 → RAG 检索 → 回答生成，端到端 &lt; 2s；WarmupChain 与 VisionChain 并行执行，先出垫片反馈再出分析结果，降低用户感知延迟</li>
-        <li>构建多路 RAG 检索：文本稀疏 + 稠密 + 图片向量三路召回，加权融合 + Rerank 重排序；单节点支撑 100+ WebRTC 并发连接，30fps 实时视频流</li>
-        <li>统一 WebRTC + WebSocket 协议层，一套后端服务同时支撑 AR 眼镜、手机 APP、H5、小程序多端接入</li>
+        <li>设计 4 层微服务架构，主导核心链路方案设计与后端实现；统一 WebRTC + WebSocket 协议层抽象多端通信差异，单节点 100+ 并发、30fps 视频流</li>
+        <li>全链路流式处理 VAD → ASR → WarmupChain 垫片 → VLM 视觉分析 → RAG 检索 → 回答生成，端到端 &lt; 2s；垫片与视觉链并行执行降低感知延迟</li>
+        <li>构建基于 Milvus 的多路 RAG 检索 (文本稀疏 + 稠密 + 图片向量三路召回，加权融合 + Rerank 重排序)，支撑知识库毫秒级检索</li>
+        <li>设计双缓存 Agent 记忆系统 (VQA / RAG 分离存储) + Mem0 长期记忆，支撑跨会话上下文延续</li>
+        <li>设计主动任务系统，以周期抽帧 + LLM 条件判定替代被动式问答交互，满足条件自动触发用户预设任务</li>
       </ul>
 
       <div class="entry-desc" style="margin-top:10pt;"><b>OSMAGIC 智慧城市 AI 算法平台 – 城市治理事件管理</b></div>
+      <div class="proj-desc">公司旗舰产品，对接海康/大华摄像头，CV 小模型实时视频分析 + 告警研判→处理→审核闭环。面向园区安防、明厨亮灶、工地安全等场景。</div>
       <ul class="bullets">
-        <li><b>学习中心 (独立负责)</b>：从 0 到 1 构建用户自助训练小模型的完整平台，替代传统厂商定制模式，算法上线周期从数周缩短至天级</li>
-        <li>学习中心涵盖数据集管理、标注任务分配与多人协作、GPU 训练任务调度与监控、模型评估验证、镜像打包发布全流程闭环，训练完成一键发布为算法能力直接绑定摄像头执行检测</li>
-        <li><b>事件中心 &amp; 大模型智能研判</b>：开发事件中心告警展示模块；引入 VLM 大模型替代纯规则研判，将告警图片 + CV 检测框 + 用户预设警戒框输入大模型，结合 Prompt 工程为 6 种告警类型定制研判规则，JSON 结构化输出，与原有规则引擎并行运行</li>
+        <li><b>学习中心 (独立负责)</b>：从 0 到 1 构建用户自助训练小模型的完整平台，替代传统厂商定制模式，算法上线周期从数周缩短至天级。涵盖数据集管理、标注协作、GPU 训练调度、模型评估、镜像打包发布全流程闭环</li>
+        <li>开发告警事件管理模块，对接算法侧推送的告警数据，实现研判→处理→审核全流程闭环展示</li>
+        <li>引入 VLM + Prompt Engineering 替代纯规则研判，为多种告警类型分别定制研判规则，JSON 结构化输出与规则引擎并行运行，有效降低误报率</li>
       </ul>
     </div>
 
@@ -185,6 +209,7 @@
       <div class="entry-sub">Java 开发工程师 / 小组长 (带 3–4 人)</div>
 
       <div class="entry-desc"><b>协同云-云设计平台 · 开发小组长</b></div>
+      <div class="proj-desc">面向企业用户的 SaaS 云平台，提供应用包在线定制、设计、试用、售卖一站式服务，支撑中小企业业务模型线上复用。</div>
       <ul class="bullets">
         <li>参与技术选型，主导分布式服务架构设计 (Spring Boot + Nacos + Kafka)，负责项目落地与生产环境部署</li>
         <li>管控小组开发进度，撰写功能设计文档，定期组织 Code Review 保障代码质量与一致性</li>
@@ -230,21 +255,6 @@
     </div>
   </section>
 
-  <!-- ═══════ SKILLS ═══════ -->
-  <section class="section">
-    <div class="sec-title">专业技能</div>
-
-    <div class="skill-row"><b>语言</b>：Java (主力，虚拟线程、JVM 调优、并发编程)、Python</div>
-    <div class="skill-row"><b>Java 生态</b>：Spring Boot / Spring AI / MyBatis / Netty；常用设计模式；JVM 性能调优 (内存泄漏排查、GC 策略、堆dump分析)</div>
-    <div class="skill-row"><b>AI 框架</b>：LangChain / LangGraph / Spring AI</div>
-    <div class="skill-row"><b>AI 范式与协议</b>：ReAct Agent / RAG / Tool Calling / VLM / Prompt Engineering；MCP (Model Context Protocol) / Skills / A2A (Agent-to-Agent)</div>
-    <div class="skill-row"><b>分布式与中间件</b>：Kafka (消息可靠性、顺序性、消息堆积治理)、Redis (缓存穿透/击穿/雪崩、分布式锁)；Nacos、Sentinel、Zookeeper；分布式事务 (Kafka + 本地消息表)、分布式一致性算法</div>
-    <div class="skill-row"><b>数据库与搜索</b>：MySQL (索引优化、SQL 调优、事务与锁机制)、ElasticSearch (全文检索、聚合分析)、Milvus (向量检索、多路召回融合)</div>
-    <div class="skill-row"><b>实时通信</b>：WebRTC (FastRTC)、WebSocket、SSE 服务端推送</div>
-    <div class="skill-row"><b>语音与视觉</b>：讯飞 ASR/TTS、VAD 语音活动检测、CV 算法集成 (目标检测、行为识别)</div>
-    <div class="skill-row"><b>DevOps</b>：Docker、Kubernetes、SkyWalking (链路追踪)</div>
-  </section>
-
   <!-- ═══════ EDUCATION ═══════ -->
   <section class="section">
     <div class="sec-title">教育背景</div>
@@ -253,9 +263,8 @@
       <span class="right">2015.08 – 2019.05</span>
     </div>
     <div class="edu-detail">
-      信息与计算科学 · 本科 · 理学院<br>
-      GPA 专业前 10% · 理学院院团委优秀干事 · 数学建模小美赛三等奖<br>
-      相关课程：计算机组成原理、计算机网络、操作系统、算法与数据结构、数据库系统概论、数学分析、高等代数与解析几何
+      信息与计算科学 · 本科 · 理学院 · GPA 专业前 10%<br>
+      理学院院团委优秀干事 · 数学建模小美赛三等奖
     </div>
   </section>
 
@@ -264,7 +273,7 @@
     <div class="sec-title">自我评价</div>
     <ul class="bullets">
       <li>7 年 Java 后端开发经验，经历安防 (海康) → 政法 (华宇) → 企业服务 (致远) → AI (考拉悠然)，各阶段均能快速深入业务并承担核心角色</li>
-      <li>近一年在考拉悠然深度参与 4 个 AI 项目 (深汕智能体平台 / Video-Agent / UU Holo / OSMAGIC 算法平台)，涵盖 ReAct Agent、LangGraph 多 Agent、RAG、WebRTC 等 AI 工程范式，并独立交付其中多个核心模块</li>
+      <li>近一年在考拉悠然深度参与 4 个 AI Agent 项目 (智能体平台 / Video-Agent / UU Holo / OSMAGIC 算法平台)，覆盖 <b>多Agent协作、LangGraph、ReAct、RAG、VLM、MCP</b> 等核心技术，独立交付多个核心模块</li>
       <li>在致远互联担任小组长 3 年，具备带领小团队、管控开发进度、组织技术评审的实际管理经验</li>
       <li>擅长性能调优，具备从业务代码到 JVM 底层、从单条 SQL 到分布式架构的全链路问题定位与优化能力，有接口响应从 1500ms 优化至 80ms 的实际案例</li>
       <li>具备 Java + Python 双语言跨栈开发能力，一年内完成从传统企业 Java 开发到 AI Agent 工程化的技术转型</li>
