@@ -140,13 +140,16 @@
 
     <div class="skill-row"><b>语言</b>：Java (主力，虚拟线程、JVM 调优、并发编程)、Python</div>
     <div class="skill-row"><b>Java 生态</b>：Spring Boot / Spring AI / MyBatis / Netty；常用设计模式；JVM 性能调优 (内存分析、GC 策略)</div>
-    <div class="skill-row"><b>AI Agent 框架</b>：LangChain / LangGraph / LlamaIndex / Spring AI；FastAPI (Python Web)</div>
+    <div class="skill-row"><b>AI Agent 框架</b>：LangChain / LangGraph / LlamaIndex；FastAPI (Python Web)</div>
     <div class="skill-row"><b>Agent 开发平台</b>：Dify / Coze / 毕升 (Bisheng)，有深入调研与集成经验</div>
     <div class="skill-row"><b>Agent 核心技术</b>：ReAct / Tool Calling / 任务规划 (Task Planning) / 记忆机制 (Memory) / 多 Agent 协作 (Multi-Agent) / HITL 人机协同</div>
     <div class="skill-row"><b>RAG &amp; 多模态</b>：检索增强生成 (RAG) / VLM 视觉语言模型 / Prompt Engineering；MCP / Skills / A2A 协议</div>
     <div class="skill-row"><b>分布式与中间件</b>：Kafka (消息可靠性、顺序性、堆积治理)、Redis (缓存穿透/击穿/雪崩、分布式锁)；Nacos、Sentinel、Zookeeper；分布式事务 (Kafka + 本地消息表)</div>
     <div class="skill-row"><b>数据库与搜索</b>：MySQL (索引优化、SQL 调优、事务与锁机制)、ElasticSearch (全文检索、聚合分析)、Milvus (向量检索、多路召回融合)</div>
     <div class="skill-row"><b>实时通信 &amp; 音视频</b>：WebRTC (FastRTC)、WebSocket、SSE 服务端推送；讯飞 ASR/TTS、VAD 语音活动检测</div>
+    <div class="skill-row"><b>大模型平台</b>：Claude 系列 (AWS Bedrock)、DeepSeek 系列、Qwen (通义千问) 系列；多模型路由与工程化对接</div>
+    <div class="skill-row"><b>LLM 可观测性</b>：Langfuse (tracing / generation / span 三级追踪)</div>
+    <div class="skill-row"><b>AI 编码工具</b>：Claude Code / Cursor / Codex，熟练 VideoCoding</div>
     <div class="skill-row"><b>DevOps &amp; 部署</b>：Docker、Kubernetes、SkyWalking (链路追踪)；LLM API 服务化部署</div>
   </section>
 
@@ -162,23 +165,23 @@
       </div>
       <div class="entry-sub">AI 应用开发工程师</div>
 
-      <div class="entry-desc"><b>深汕智能体平台 – 政务 AI Agent 综合平台</b></div>
-      <div class="proj-desc">面向深汕政府的完整 AI Agent 平台，提供从数字员工创建、编排调度到全链路审计的一站式能力。负责数字员工系统与可观测性体系建设。</div>
+      <div class="entry-desc"><b>智能体平台 – 面向政企的标准 AI Agent 产品</b></div>
+      <div class="proj-desc">面向政企客户的标准化智能体平台产品，提供从数字员工创建、编排调度到全链路审计的一站式能力。负责数字员工系统与可观测性体系建设。</div>
       <ul class="bullets">
         <li>以 hermes-agent 为底座构建<b>数字员工</b>，支持用户自助创建——自由选配或由大模型根据需求描述智能推荐 MCP 工具 / Skills / 知识库 / LLM 模型 / 毕升工作流 (封装为 MCP)，覆盖审批自动化、智能问答、定时巡检等多类政务场景</li>
-        <li>每个数字员工为独立 K8s Pod，按使用状态动态拉起/停止，实现资源按需分配与多租户隔离，支撑同时运行多个活跃实例</li>
+        <li>每个数字员工为独立 K8s Pod，按使用状态动态拉起/停止，实现资源按需分配与多租户隔离，支撑用户按需使用、资源弹性伸缩</li>
         <li><b>AgentFactory (独立负责)</b>：基于 LangGraph + LangChain 构建 6 Agent 多智能体协作架构，实现自然语言→毕升工作流自动生成，支持全部 20+ 节点类型，生成准确率约 85%</li>
-        <li>开发 Langfuse 插件，将毕升、AgentFactory、hermes-agent 的大模型完整执行链路统一接入 tracing，满足政务合规对每次调用可追溯、可审计的要求</li>
+        <li>开发 Langfuse 插件，将毕升、AgentFactory、hermes-agent 三套系统的大模型完整执行链路统一接入 tracing，满足政务合规对每次调用可追溯、可审计的要求</li>
       </ul>
 
       <div class="entry-desc" style="margin-top:10pt;"><b>Video-Agent – 基于 ReAct 范式的智能视频分析代理系统</b></div>
       <div class="proj-desc">将 LLM 与 CV 算法结合的智能视频分析系统，用户通过自然语言驱动视频检索、分析、布控等任务。服务于政企安防、智慧城市等场景。</div>
       <ul class="bullets">
-        <li>设计 UranToolCallingManager 核心调度器，将 ReAct「思考–行动–观察–循环」范式工程化落地，引入 Tool Search 动态发现机制，将全量工具注入优化为按需检索加载，解决工具增多导致的上下文膨胀与模型注意力稀释问题</li>
+        <li>将 ReAct「思考–行动–观察–循环」范式工程化落地，构建完整的 Agent 调度与 harness 控制层——最大迭代次数限制防止无限循环、Tool Search 动态发现按需注入工具避免上下文膨胀与注意力稀释、对话历史滑动窗口 + 关键信息摘要控制长对话 Token 消耗</li>
         <li>设计上下文传递机制，将多轮 ReAct 循环串联为可自动衔接的执行链路 (检索→匹配→分析→布控→报告)，支撑单次对话最多多轮工具调用的复杂任务</li>
         <li>主导 bind_ability CV 算法匹配工具，根据用户需求自动匹配平台算法库，无现成算法时触发自动能力生成流程，算法覆盖多种安防与工业场景</li>
         <li>搭建多模态预处理管线，统一音频、图片、视频、文本四种输入模态到 ReAct 决策入口，支持拒答短路等优化策略</li>
-        <li>Spring Event + Kafka 解耦工具层与 SSE 推送层，Redis 状态轮询实现关键操作的人机协同确认 (确认/中断/错误三态流转)</li>
+        <li>Spring Event + Kafka 解耦工具层与 SSE 推送层，Redis 状态轮询实现关键操作的人机协同确认</li>
       </ul>
 
       <div class="entry-desc" style="margin-top:10pt;"><b>UU Holo – AR 智能助手系统</b></div>
@@ -195,7 +198,7 @@
       <div class="proj-desc">公司旗舰产品，对接海康/大华摄像头，CV 小模型实时视频分析 + 告警研判→处理→审核闭环。面向园区安防、明厨亮灶、工地安全等场景。</div>
       <ul class="bullets">
         <li><b>学习中心 (独立负责)</b>：从 0 到 1 构建用户自助训练小模型的完整平台，替代传统厂商定制模式，算法上线周期从数周缩短至天级。涵盖数据集管理、标注协作、GPU 训练调度、模型评估、镜像打包发布全流程闭环</li>
-        <li>开发告警事件管理模块，对接算法侧推送的告警数据，实现研判→处理→审核全流程闭环展示</li>
+        <li>设计告警事件管理模块，对接算法侧实时推送的告警数据，构建研判→处理→审核全流程闭环，替代分散的人工处理流程</li>
         <li>引入 VLM + Prompt Engineering 替代纯规则研判，为多种告警类型分别定制研判规则，JSON 结构化输出与规则引擎并行运行，有效降低误报率</li>
       </ul>
     </div>
@@ -273,7 +276,7 @@
     <div class="sec-title">自我评价</div>
     <ul class="bullets">
       <li>7 年 Java 后端开发经验，经历安防 (海康) → 政法 (华宇) → 企业服务 (致远) → AI (考拉悠然)，各阶段均能快速深入业务并承担核心角色</li>
-      <li>近一年在考拉悠然深度参与 4 个 AI Agent 项目 (智能体平台 / Video-Agent / UU Holo / OSMAGIC 算法平台)，覆盖 <b>多Agent协作、LangGraph、ReAct、RAG、VLM、MCP</b> 等核心技术，独立交付多个核心模块</li>
+      <li>在考拉悠然期间深度参与 4 个 AI Agent 项目 (智能体平台 / Video-Agent / UU Holo / OSMAGIC 算法平台)，覆盖 <b>多Agent协作、LangGraph、ReAct、RAG、VLM、MCP</b> 等核心技术，独立交付多个核心模块</li>
       <li>在致远互联担任小组长 3 年，具备带领小团队、管控开发进度、组织技术评审的实际管理经验</li>
       <li>擅长性能调优，具备从业务代码到 JVM 底层、从单条 SQL 到分布式架构的全链路问题定位与优化能力，有接口响应从 1500ms 优化至 80ms 的实际案例</li>
       <li>具备 Java + Python 双语言跨栈开发能力，一年内完成从传统企业 Java 开发到 AI Agent 工程化的技术转型</li>
