@@ -84,7 +84,9 @@
       "Bash(boss --*)",
       "Skill(boss-agent)",
       "PowerShell(\\(Get-ChildItem \"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\ms-playwright\\\\chromium-1223\\\\chrome-win64\" -Force\\).Count; Get-ChildItem \"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\ms-playwright\\\\chromium-1223\\\\chrome-win64\" -Name -Force | Select-Object -First 10)",
-      "mcp__winauto-wx__send_messages"
+      "mcp__winauto-wx__send_messages",
+      "Bash(Get-ChildItem *)",
+      "Skill(interview-prep-generator)"
     ]
   }
 }
