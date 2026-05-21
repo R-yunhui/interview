@@ -8,3 +8,4 @@
 - [知识库瘦身](knowledge_base_cleanup.md) — 去重/过期清理/质量评分/重建索引
 - [RAGAS 评估框架](ragas_evaluation_framework.md) — 五大指标、代码示例、CI/CD 集成
 - [GraphRAG 知识图谱](graphrag_knowledge_graph.md) — GraphRAG 概念、图谱+向量检索结合
+- [一面模拟面试](mock_interview_agent_engineer.md) — 2026-05-21 一面模拟面试，12题覆盖Agent架构/RAG/MCP/LLMOps + JD差距分析

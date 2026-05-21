@@ -86,7 +86,26 @@
       "PowerShell(\\(Get-ChildItem \"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\ms-playwright\\\\chromium-1223\\\\chrome-win64\" -Force\\).Count; Get-ChildItem \"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\ms-playwright\\\\chromium-1223\\\\chrome-win64\" -Name -Force | Select-Object -First 10)",
       "mcp__winauto-wx__send_messages",
       "Bash(Get-ChildItem *)",
-      "Skill(interview-prep-generator)"
+      "Skill(interview-prep-generator)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:zhuanlan.zhihu.com)",
+      "WebFetch(domain:docs.anthropic.com)",
+      "Bash(uv add *)",
+      "Bash(uv run *)",
+      "Bash(powershell *)",
+      "Bash(wsl --version)",
+      "Bash(wsl -l -v)",
+      "Bash(claude plugin *)",
+      "Bash(uv --version)",
+      "Bash(ffmpeg -version)",
+      "Bash(where voicemode *)",
+      "PowerShell(uvx voice-mode-install *)",
+      "Bash(wsl -e nvidia-smi)",
+      "Bash(wsl -e which nvidia-smi)",
+      "Bash(wsl -e stat /usr/bin/nvidia-smi)",
+      "Bash(wsl -e find /home/renyh/.local/share/uv/tools/voice-mode/lib/python3.11/site-packages/ -name \"*.py\" -path \"*whisper*\")",
+      "Bash(wsl *)",
+      "Bash(claude mcp *)"
     ]
   }
 }
