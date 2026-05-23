@@ -25,6 +25,15 @@ metadata:
 11. 模型微调工程化（参考）
 12. 城市级视频分析系统设计（参考）
 
+## 真实面试问题（2026-05-21 一面）
+
+1. Hermes-agent vs Bisheng 区别？为什么两者都使用？
+2. Hermes 沙箱问题如何处理？
+3. 基于 Hermes 做了哪些定制开发？
+4. 为什么选择 Hermes 而不是其他方案？
+5. RAG：Milvus 选型/稀疏索引/加权融合（RRF）
+6. 垫片（WarmupChain）原理与触发时机
+
 ## JD 差距提醒
 
 - LlamaIndex（需补）
