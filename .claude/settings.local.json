@@ -105,7 +105,9 @@
       "Bash(wsl -e stat /usr/bin/nvidia-smi)",
       "Bash(wsl -e find /home/renyh/.local/share/uv/tools/voice-mode/lib/python3.11/site-packages/ -name \"*.py\" -path \"*whisper*\")",
       "Bash(wsl *)",
-      "Bash(claude mcp *)"
+      "Bash(claude mcp *)",
+      "Bash(git commit *)",
+      "WebFetch(domain:www.nowcoder.com)"
     ]
   }
 }
