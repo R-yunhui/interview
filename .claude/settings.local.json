@@ -107,7 +107,13 @@
       "Bash(wsl *)",
       "Bash(claude mcp *)",
       "Bash(git commit *)",
-      "WebFetch(domain:www.nowcoder.com)"
+      "WebFetch(domain:www.nowcoder.com)",
+      "mcp__context7__resolve-library-id",
+      "Bash(dir *)",
+      "PowerShell(New-Item *)",
+      "PowerShell(Move-Item *)",
+      "mcp__plugin_context7_context7__resolve-library-id",
+      "mcp__plugin_context7_context7__query-docs"
     ]
   }
 }

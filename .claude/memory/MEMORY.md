@@ -9,3 +9,6 @@
 - [RAGAS 评估框架](ragas_evaluation_framework.md) — 五大指标、代码示例、CI/CD 集成
 - [GraphRAG 知识图谱](graphrag_knowledge_graph.md) — GraphRAG 概念、图谱+向量检索结合
 - [一面模拟面试](mock_interview_agent_engineer.md) — 2026-05-21 一面模拟面试，12题覆盖Agent架构/RAG/MCP/LLMOps + JD差距分析
+- [ReAct Agent 迭代次数配置](interview/react_agent_iteration_limit.md) — 预设值+线上统计+HITL 三层兜底策略
+- [RAG 全链路深度调研](interview/rag_deep_research.md) — 分块/检索/生成优化 + 评估指标 + Golden Dataset + CI/CD + 线上监控 + 排查方法论
+- [RAG 评估指标体系](interview/rag_evaluation_metrics.md) — 检索层/生成层/业务层/运营层/安全层/健康度六维指标全览
