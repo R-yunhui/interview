@@ -12,3 +12,7 @@
 - [ReAct Agent 迭代次数配置](interview/react_agent_iteration_limit.md) — 预设值+线上统计+HITL 三层兜底策略
 - [RAG 全链路深度调研](interview/rag_deep_research.md) — 分块/检索/生成优化 + 评估指标 + Golden Dataset + CI/CD + 线上监控 + 排查方法论
 - [RAG 评估指标体系](interview/rag_evaluation_metrics.md) — 检索层/生成层/业务层/运营层/安全层/健康度六维指标全览
+- [Agent 工具选择与 Token 优化](interview/agent_tool_selection_optimization_research.md) — 语义工具选择/预算控制/上下文压缩/缓存六层体系，Token 降低 82-91%
+- [Hermes Agent 数字员工场景分析](interview/hermes_agent_analysis.md) — Hermes Agent 架构分析，含 Tool Search/工具集/缺失能力与增强路线图
+- [多智能体编排全攻略](interview/multi_agent_orchestration_research.md) — 七大编排拓扑/上下文传递/框架对比/Swarm vs Supervisor/面试要点
+- [多智能体编排与Agent架构面试题](interview/agent_orchestration_interview_questions.md) — 22道面试题含ReAct/Plan-and-Execute/MCP/Tool Call/Skill/Tool Search/上下文管理
