@@ -657,6 +657,18 @@ Observability: RAGAS 5% 在线采样 + Prometheus 延迟直方图
 | **Arize/Phoenix** | 可观测性 | 深度 ML 模型监控能力 |
 | **Braintrust** | 评估管理 | 人工标注 + 自动化评估 |
 
+**Agent 评估三大粒度（LangChain 2026）：**
+
+| 粒度 | 类比 | 输入难度 | 评分自动化 | 架构稳定性要求 |
+|:----:|:----:|:--------:|:---------:|:------------:|
+| **Run-Level（单步）** | 单元测试 | ⭐（容易构造）| ⭐⭐⭐（容易）| ⭐⭐⭐（需要稳定）|
+| **Trace-Level（轨迹）** | 集成测试 | ⭐⭐ | ⭐⭐ | ⭐⭐ |
+| **Thread-Level（多轮）** | 端到端测试 | ⭐⭐⭐ | ⭐（最难）| ⭐ |
+
+- **单步评估（Run-Level）**：验证单次 Tool Call 是否正确，约占总测试套件的 50%
+- **轨迹评估（Trace-Level）**：验证整个 Agent 执行路径是否合理，最常见评估起点
+- **多轮评估（Thread-Level）**：验证 Agent 在多个对话回合中是否保持上下文一致性（最难实现）
+
 **关键指标：**
 - **工具选择准确率**：是否在正确时间选择了正确工具
 - **任务完成率**：Agent 是否成功完成目标
@@ -664,8 +676,23 @@ Observability: RAGAS 5% 在线采样 + Prometheus 延迟直方图
 - **错误恢复率**：遇到错误时能否自主恢复
 - **绕路率**：Agent 是否走了不必要的弯路
 
+**Agent Improvement Loop（Agent 改进闭环）：**
+
+```
+生产 Trace → Annotation Queue（人工标注）
+  → 构建测试数据集 → Experiment（实验） → 线上验证
+```
+
+- 生产环境 Trace 暴露失败模式
+- Annotation Queue 让人工 Reviewer 对特定 Trace 打标（相关性/正确性/语气/安全性）
+- LLM-as-Judge 在线评估器可扩展到人工无法处理的数量级（50-100 traces/小时）
+- 建议**采样 10-20% 流量做评估**，全量评估成本太高
+
 **面试加分：**
-> "Agent 评估最大的挑战是**你不知道正确答案是什么**。传统软件输入输出确定，Agent 输出是开放的。所以我用 LangSmith 的 Insights Agent 自动分析生产 traces，它会自己发现常见的错误模式。**89% 的团队有 Tracing，只有 52% 有 Evaluation**，核心原因就是评估太难自动化了。"
+> "Agent 评估最大的挑战是**你不知道正确答案是什么**。传统软件输入输出确定，Agent 输出是开放的。所以我用 LangSmith 的 Insights Agent 自动分析生产 traces，它会自己发现常见的错误模式。**89% 的团队有 Tracing，只有 52% 有 Evaluation**，核心原因就是评估太难自动化了。另一个关键是 **Agent Improvement Loop**——生产暴露问题 → 人工标注 → 构建测试集 → 实验修复 → 线上验证，这个闭环必须跑通。"
+
+**面试加分（APM 工具的局限）：**
+> "传统 APM 工具（Datadog/New Relic）在 Agent 场景有三个短板：① **Payload**——自然语言不适合结构化日志；② **连接性**——它们没有和 Eval/Experiment 开发闭环集成；③ **用户**——工具要服务 AI 工程师、PM、领域专家，不只是 SRE。"
 
 ---
 
