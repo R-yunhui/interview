@@ -16,3 +16,4 @@
 - [Hermes Agent 数字员工场景分析](interview/hermes_agent_analysis.md) — Hermes Agent 架构分析，含 Tool Search/工具集/缺失能力与增强路线图
 - [多智能体编排全攻略](interview/multi_agent_orchestration_research.md) — 七大编排拓扑/上下文传递/框架对比/Swarm vs Supervisor/面试要点
 - [多智能体编排与Agent架构面试题](interview/agent_orchestration_interview_questions.md) — 22道面试题含ReAct/Plan-and-Execute/MCP/Tool Call/Skill/Tool Search/上下文管理
+- [LLM应用开发与RAG面试题](interview/llm_app_dev_rag_interview_questions.md) — 27道面试题含RAG全流程/检索优化/评估/幻觉/Agent开发/生产落地/场景实战
