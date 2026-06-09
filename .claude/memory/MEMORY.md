@@ -15,6 +15,9 @@
 - [Agent 工具选择与 Token 优化](interview/agent_tool_selection_optimization_research.md) — 语义工具选择/预算控制/上下文压缩/缓存六层体系，Token 降低 82-91%
 - [Hermes Agent 数字员工场景分析](interview/hermes_agent_analysis.md) — Hermes Agent 架构分析，含 Tool Search/工具集/缺失能力与增强路线图
 - [Hermes Agent vs DeerFlow 深度调研](interview/hermes_agent_deerflow_research.md) — Hermes Agent 和 DeerFlow 的记忆/架构/技术栈/实现原理对比
+- [Query 改写业内实践](interview/query_rewriting_industry_research.md) — Elastic/ZenML/快手/企业案例，5类改写技术及评价数据
 - [多智能体编排全攻略](interview/multi_agent_orchestration_research.md) — 七大编排拓扑/上下文传递/框架对比/Swarm vs Supervisor/面试要点
 - [多智能体编排与Agent架构面试题](interview/agent_orchestration_interview_questions.md) — 22道面试题含ReAct/Plan-and-Execute/MCP/Tool Call/Skill/Tool Search/上下文管理
 - [LLM应用开发与RAG面试题](interview/llm_app_dev_rag_interview_questions.md) — 27道面试题含RAG全流程/检索优化/评估/幻觉/Agent开发/生产落地/场景实战
+- [RAG完整流程梳理](interview/rag_complete_flow.md) — RAG 数据准备/问答管线/评估监控全链路，含Parent-Child分块/ES+Milvus双路检索/RRF/Reranker/Query改写/三层评估体系
+- [Agent记忆系统设计](interview/agent_memory_system_design.md) — Agent记忆分层架构（工作/情景/语义/程序/用户画像/反思六层）+ 存储检索 + 遗忘机制 + 安全隔离 + 业界方案对比
