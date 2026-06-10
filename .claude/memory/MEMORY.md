@@ -21,3 +21,4 @@
 - [LLM应用开发与RAG面试题](interview/llm_app_dev_rag_interview_questions.md) — 27道面试题含RAG全流程/检索优化/评估/幻觉/Agent开发/生产落地/场景实战
 - [RAG完整流程梳理](interview/rag_complete_flow.md) — RAG 数据准备/问答管线/评估监控全链路，含Parent-Child分块/ES+Milvus双路检索/RRF/Reranker/Query改写/三层评估体系
 - [Agent记忆系统设计](interview/agent_memory_system_design.md) — Agent记忆分层架构（工作/情景/语义/程序/用户画像/反思六层）+ 存储检索 + 遗忘机制 + 安全隔离 + 业界方案对比
+- [上下文压缩与缓存策略](interview/context_compression_strategy.md) — 上下文压缩触发条件/五级压缩/Tool消息五种压缩策略/前缀缓存四层体系
